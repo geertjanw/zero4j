@@ -89,6 +89,10 @@ java -jar zero4j.jar swap /usr/java/jre1.8.0_391 --to corretto
 
 It never touches the original installation. Point `JAVA_HOME` at the new home, test your applications on it, then remove the Oracle JDK yourself.
 
+## Claude Code skill
+
+The repository includes a [Claude Code skill](.claude/skills/zero4j/SKILL.md). Open the repo in Claude Code and ask "which of my Java installs need an Oracle licence?": Claude builds Zero4J, scans, reports by verdict, and only swaps when you ask. To use it outside this repo, copy `.claude/skills/zero4j/` into `~/.claude/skills/`.
+
 ## License
 
 Apache License 2.0
