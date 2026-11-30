@@ -85,7 +85,7 @@ java -jar zero4j.jar swap "/Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents
 java -jar zero4j.jar swap /usr/java/jre1.8.0_391 --to corretto
 ```
 
-`swap` looks up the latest free build of the same feature release, for the same platform and the same package type (JDK or JRE), through the [foojay Disco API](https://api.foojay.io/swagger-ui). It downloads it, verifies its published checksum and unpacks it into `~/.zero4j/jdks`. Pick any distribution the Disco API knows with `--to`; the default is Eclipse Temurin.
+`swap` looks up the latest free build of the same feature release, for the same platform and the same package type (JDK or JRE), through the [Foojay Disco API](https://api.foojay.io/swagger-ui). It downloads it, verifies its published checksum and unpacks it into `~/.zero4j/jdks`. Pick any distribution the Disco API knows with `--to`; the default is Eclipse Temurin.
 
 It never touches the original installation. Point `JAVA_HOME` at the new home, test your applications on it, then remove the Oracle JDK yourself.
 
